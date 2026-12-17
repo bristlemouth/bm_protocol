@@ -3,7 +3,7 @@
 #include <stdarg.h>
 #include <stdlib.h>
 
-constexpr size_t SENSOR_LOG_BUF_SIZE = 512;
+constexpr size_t SENSOR_LOG_BUF_SIZE = 2048;
 constexpr bool USE_HEADER = true;
 constexpr bool NO_HEADER = false;
 
