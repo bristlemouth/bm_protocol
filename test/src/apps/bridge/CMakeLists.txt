@@ -43,6 +43,8 @@ target_include_directories(report_builder_tests
     ${SRC_DIR}/lib/bm_core/common
     ${SRC_DIR}/lib/bm_core/middleware
     ${SRC_DIR}/lib/bm_core/test
+    ${SRC_DIR}/lib/bm_ncp
+    ${SRC_DIR}/lib/drivers/abstract
     ${SRC_DIR}/lib/bm_serial
     ${SRC_DIR}/lib/common
     ${SRC_DIR}/third_party/FreeRTOS/Source/include
