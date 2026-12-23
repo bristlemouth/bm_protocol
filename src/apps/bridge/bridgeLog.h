@@ -6,7 +6,7 @@
 #include <stdlib.h>
 
 constexpr size_t SENSOR_LOG_BUF_SIZE =
-    NCP_BUFF_LEN - (sizeof(bm_serial_packet_t) + sizeof(bm_serial_pub_header_t));
+    (NCP_BUFF_LEN - (sizeof(bm_serial_packet_t) + sizeof(bm_serial_pub_header_t)));
 constexpr bool USE_HEADER = true;
 constexpr bool NO_HEADER = false;
 
